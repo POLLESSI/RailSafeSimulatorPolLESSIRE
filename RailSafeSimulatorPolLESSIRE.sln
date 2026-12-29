@@ -1,0 +1,75 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.38010.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RailSafeSimulatorPolLESSIRE.API", "RailSafeSimulatorPolLESSIRE\RailSafeSimulatorPolLESSIRE.API.csproj", "{02ADE57A-04E3-42C2-88CD-7877903890B2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RailSafeSimulatorPolLESSIRE.Application", "RailSafeSimulatorPolLESSIRE.Application\RailSafeSimulatorPolLESSIRE.Application.csproj", "{BE8884F5-2076-40BE-AD0E-C57E89FDDF39}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RailSafeSimulatorPolLESSIRE.Domain", "RailSafeSimulatorPolLESSIRE.Domain\RailSafeSimulatorPolLESSIRE.Domain.csproj", "{6C9A0A0F-166C-4898-9BEB-2603AFAA3DAC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RailSafeSimulatorPolLESSIRE.DTOs", "RailSafeSimulatorPolLESSIRE.DTOs\RailSafeSimulatorPolLESSIRE.DTOs.csproj", "{FC28CCD6-B79A-48A6-9936-7AD8931AE31D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RailSafeSimulatorPolLESSIRE.Hubs", "RailSafeSimulatorPolLESSIRE.Hubs\RailSafeSimulatorPolLESSIRE.Hubs.csproj", "{9C70FB12-ADA5-42D1-87FA-9955841F6F0E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RailSafeSimulatorPolLESSIRE.Infrastructure", "RailSafeSimulatorPolLESSIRE.Infrastructure\RailSafeSimulatorPolLESSIRE.Infrastructure.csproj", "{AA823C32-BA18-465D-B9F9-7AC4EA2083C9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RailSafeSimulatorPolLESSIRE.Shared", "RailSafeSimulatorPolLESSIRE.Shared\RailSafeSimulatorPolLESSIRE.Shared.csproj", "{2EC6B8E2-E221-4893-BA6A-95AE23212D40}"
+EndProject
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "RailSafeSimulatorPolLESSIRE.Db", "RailSafeSimulatorPolLESSIRE.Db\RailSafeSimulatorPolLESSIRE.Db.sqlproj", "{5AADFE6D-D52D-4206-BC69-B7E5711C997F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RailSafeSimulatorPolLESSIRE.Worker", "RailSafeSimulatorPolLESSIRE.Worker\RailSafeSimulatorPolLESSIRE.Worker.csproj", "{FE537BA9-0E3A-4E3B-9CFB-3F0035420A61}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{02ADE57A-04E3-42C2-88CD-7877903890B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{02ADE57A-04E3-42C2-88CD-7877903890B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{02ADE57A-04E3-42C2-88CD-7877903890B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{02ADE57A-04E3-42C2-88CD-7877903890B2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BE8884F5-2076-40BE-AD0E-C57E89FDDF39}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE8884F5-2076-40BE-AD0E-C57E89FDDF39}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE8884F5-2076-40BE-AD0E-C57E89FDDF39}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE8884F5-2076-40BE-AD0E-C57E89FDDF39}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6C9A0A0F-166C-4898-9BEB-2603AFAA3DAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C9A0A0F-166C-4898-9BEB-2603AFAA3DAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C9A0A0F-166C-4898-9BEB-2603AFAA3DAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C9A0A0F-166C-4898-9BEB-2603AFAA3DAC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FC28CCD6-B79A-48A6-9936-7AD8931AE31D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC28CCD6-B79A-48A6-9936-7AD8931AE31D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC28CCD6-B79A-48A6-9936-7AD8931AE31D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC28CCD6-B79A-48A6-9936-7AD8931AE31D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C70FB12-ADA5-42D1-87FA-9955841F6F0E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C70FB12-ADA5-42D1-87FA-9955841F6F0E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C70FB12-ADA5-42D1-87FA-9955841F6F0E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C70FB12-ADA5-42D1-87FA-9955841F6F0E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA823C32-BA18-465D-B9F9-7AC4EA2083C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA823C32-BA18-465D-B9F9-7AC4EA2083C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA823C32-BA18-465D-B9F9-7AC4EA2083C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA823C32-BA18-465D-B9F9-7AC4EA2083C9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2EC6B8E2-E221-4893-BA6A-95AE23212D40}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2EC6B8E2-E221-4893-BA6A-95AE23212D40}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2EC6B8E2-E221-4893-BA6A-95AE23212D40}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2EC6B8E2-E221-4893-BA6A-95AE23212D40}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5AADFE6D-D52D-4206-BC69-B7E5711C997F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5AADFE6D-D52D-4206-BC69-B7E5711C997F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5AADFE6D-D52D-4206-BC69-B7E5711C997F}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{5AADFE6D-D52D-4206-BC69-B7E5711C997F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5AADFE6D-D52D-4206-BC69-B7E5711C997F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5AADFE6D-D52D-4206-BC69-B7E5711C997F}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{FE537BA9-0E3A-4E3B-9CFB-3F0035420A61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE537BA9-0E3A-4E3B-9CFB-3F0035420A61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE537BA9-0E3A-4E3B-9CFB-3F0035420A61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE537BA9-0E3A-4E3B-9CFB-3F0035420A61}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2963C5DC-C599-4920-89E5-D2494E5D827C}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Abstractions\" />
+    <Folder Include="AI\dotnet-bridge\" />
+    <Folder Include="Behaviors\" />
+    <Folder Include="Common\" />
+    <Folder Include="CQRS\" />
+    <Folder Include="Exceptions\" />
+    <Folder Include="Extensions\" />
+    <Folder Include="Mistral\" />
+    <Folder Include="Mongo\" />
+    <Folder Include="Time\" />
+    <Folder Include="Pipelines\" />
+    <Folder Include="Options\" />
+  </ItemGroup>
+
+</Project>

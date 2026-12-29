@@ -1,0 +1,10 @@
+﻿CREATE TABLE [dbo].[NUser]
+(
+	[Id] INT IDENTITY(1,1),
+
+
+
+
+
+	CONSTRAINT PK_NUser PRIMARY KEY CLUSTERED ([Id]),
+)

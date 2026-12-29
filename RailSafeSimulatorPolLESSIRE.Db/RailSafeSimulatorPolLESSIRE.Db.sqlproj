@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <Name>RailSafeSimulatorPolLESSIRE.Db</Name>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectVersion>4.1</ProjectVersion>
+    <ProjectGuid>{5aadfe6d-d52d-4206-bc69-b7e5711c997f}</ProjectGuid>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql150DatabaseSchemaProvider</DSP>
+    <OutputType>Database</OutputType>
+    <RootPath>
+    </RootPath>
+    <RootNamespace>RailSafeSimulatorPolLESSIRE.Db</RootNamespace>
+    <AssemblyName>RailSafeSimulatorPolLESSIRE.Db</AssemblyName>
+    <ModelCollation>1033, CI</ModelCollation>
+    <DefaultFileStructure>BySchemaAndSchemaType</DefaultFileStructure>
+    <DeployToDatabase>True</DeployToDatabase>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <TargetLanguage>CS</TargetLanguage>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <SqlServerVerification>False</SqlServerVerification>
+    <IncludeCompositeObjects>True</IncludeCompositeObjects>
+    <TargetDatabaseSet>True</TargetDatabaseSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>False</TreatWarningsAsErrors>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">11.0</VisualStudioVersion>
+    <!-- Default to the v11.0 targets path if the targets file for the current VS version is not found -->
+    <SSDTExists Condition="Exists('$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets')">True</SSDTExists>
+    <VisualStudioVersion Condition="'$(SSDTExists)' == ''">11.0</VisualStudioVersion>
+  </PropertyGroup>
+  <Import Condition="'$(SQLDBExtensionsRefPath)' != ''" Project="$(SQLDBExtensionsRefPath)\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <Import Condition="'$(SQLDBExtensionsRefPath)' == ''" Project="$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <ItemGroup>
+    <Folder Include="Properties" />
+    <Folder Include="Diagnostics" />
+    <Folder Include="Migrations" />
+    <Folder Include="Programmability" />
+    <Folder Include="Programmability\Functions" />
+    <Folder Include="Programmability\Procedures" />
+    <Folder Include="Programmability\Types" />
+    <Folder Include="Scripts" />
+    <Folder Include="Tables" />
+    <Folder Include="Types" />
+    <Folder Include="Tables\simulationEngine" />
+    <Folder Include="Tables\RailwayEnvironment" />
+    <Folder Include="Tables\AdvancedFeatures" />
+  </ItemGroup>
+  <ItemGroup>
+    <Build Include="Tables\Audit.sql" />
+    <Build Include="Tables\Authentication.sql" />
+    <Build Include="Tables\authorisation.sql" />
+    <Build Include="Tables\Automotrice.sql" />
+    <Build Include="Tables\Monitoring.sql" />
+    <Build Include="Tables\Notification.sql" />
+    <Build Include="Tables\NUser.sql" />
+    <Build Include="Tables\Railway.sql" />
+    <Build Include="Tables\RailwayBuilding.sql" />
+    <Build Include="Tables\RailwayInstrument.sql" />
+    <Build Include="Tables\Sensor.sql" />
+    <Build Include="Tables\Train.sql" />
+    <Build Include="Tables\Waggon.sql" />
+    <Build Include="Tables\RailwaySignal.sql" />
+    <Build Include="Tables\RailwayPannel.sql" />
+    <Build Include="Tables\RailEnvironment.sql" />
+    <Build Include="Tables\simulationEngine\SimulationScenario.sql" />
+    <Build Include="Tables\simulationEngine\SimulationRun.sql" />
+    <Build Include="Tables\simulationEngine\MonitoringZone.sql" />
+    <Build Include="Tables\simulationEngine\SensorReading.sql" />
+    <Build Include="Tables\simulationEngine\MonitoringEvent.sql" />
+    <Build Include="Tables\simulationEngine\Incident.sql" />
+    <Build Include="Tables\simulationEngine\SimulationEvent.sql" />
+    <Build Include="Tables\RailwayEnvironment\RailwaySection.sql" />
+    <Build Include="Tables\AdvancedFeatures\OutboxMessage.sql" />
+    <Build Include="Tables\AdvancedFeatures\SimulationParameter.sql" />
+    <Build Include="Tables\AdvancedFeatures\SimulationReport.sql" />
+    <Build Include="Tables\AdvancedFeatures\NotificationRecipient.sql" />
+    <Build Include="Tables\RailwayEnvironment\TrainComposition.sql" />
+    <Build Include="Tables\RailwayEnvironment\TrainPosition.sql" />
+    <Build Include="Tables\RailwayEnvironment\SensorConfiguration.sql" />
+    <Build Include="Tables\RailwayEnvironment\Device.sql" />
+    <Build Include="Tables\RailwayEnvironment\DeviceHeartbeat.sql" />
+    <Build Include="Tables\AdvancedFeatures\IncidentHistory.sql" />
+    <Build Include="Tables\Weather.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="RailSafeSimulatorPolLESSIRE.Db.publish.xml" />
+  </ItemGroup>
+</Project>
